@@ -4,6 +4,21 @@
 /// <reference types="./custom.d.ts" />
 
 (() => {
+	const TRACK_CATEGORY = Object.freeze({
+		click: 'Click',
+		error: 'Error',
+		result: 'Result',
+		select: 'Select',
+		show: 'Show',
+		unselect: 'Unselect',
+	});
+
+	/**
+	 * @typedef {'Click' | 'Error' | 'Result' | 'Select' | 'Show' | 'Unselect'} TTrackCategory
+	 * @typedef {'docs.code.copy' | 'docs.image.open' | 'docs.language.change' | 'docs.search.query' | 'docs.theme.change'} TTrackEventId
+	 * @typedef {string | number | ReadonlyArray<string | number> | ReadonlySet<string | number> | null} TTrackEventLabel
+	 */
+
 	/**
 	 * @param {string} url
 	 * @param {'async' | 'defer'} [method]
@@ -118,6 +133,8 @@
 
 	/** @type {() => void} */
 	let refreshSearchHeader = () => {};
+	/** @type {(category: TTrackCategory, eventId: TTrackEventId, label?: TTrackEventLabel) => void} */
+	let trackDocsEvent = () => {};
 
 	(() => {
 		const BASE_URL = 'izakaya.cc';
@@ -136,6 +153,41 @@
 				window._paq ??= [];
 				window._paq.push(...args);
 			};
+			trackDocsEvent = (category, eventId, label) => {
+				const separatorIndex = eventId.lastIndexOf('.');
+				if (
+					separatorIndex <= 0 ||
+					separatorIndex === eventId.length - 1
+				) {
+					console.warn('Ignored invalid analytics event ID.', {
+						eventId,
+					});
+					return;
+				}
+				let labelText = null;
+				if (Array.isArray(label) || label instanceof Set) {
+					const values = [...label];
+					labelText =
+						values.length === 0
+							? 'none'
+							: values.map(String).sort().join(',');
+				} else if (
+					label !== undefined &&
+					label !== null &&
+					label !== ''
+				) {
+					labelText = String(label);
+				}
+				const eventName = eventId.slice(separatorIndex + 1);
+				push([
+					'trackEvent',
+					category,
+					eventId.slice(0, separatorIndex),
+					labelText === null
+						? eventName
+						: `${eventName}:${labelText}`,
+				]);
+			};
 
 			push(
 				['enableHeartBeatTimer'],
@@ -149,10 +201,30 @@
 
 			setScriptUrlTag(ANALYTICS_SCRIPT_URL, 'async', true)
 				.then(() => {
-					FingerprintJS?.load()
-						.then((fp) => fp.get())
-						.then(({ visitorId }) => {
-							push(['setUserId', visitorId], ['trackPageView']);
+					let isPageViewTracked = false;
+					const trackPageView = () => {
+						if (isPageViewTracked) {
+							return;
+						}
+						isPageViewTracked = true;
+						push(['trackPageView']);
+					};
+					const pageViewFallback = window.setTimeout(
+						trackPageView,
+						2000
+					);
+					Promise.resolve()
+						.then(() => FingerprintJS?.load())
+						.then((fingerprint) => fingerprint?.get())
+						.then((result) => {
+							if (result?.visitorId !== undefined) {
+								push(['setUserId', result.visitorId]);
+							}
+						})
+						.catch(() => {})
+						.finally(() => {
+							window.clearTimeout(pageViewFallback);
+							trackPageView();
 						});
 					setTimeout(() => {
 						push(['ping']);
@@ -190,6 +262,62 @@
 						a.setAttribute('rel', 'noopener noreferrer');
 					}
 				} catch {}
+			}
+		});
+
+		const searchbar = document.getElementById('mdbook-searchbar');
+		if (searchbar instanceof HTMLInputElement) {
+			let searchTrackTimer = 0;
+			searchbar.addEventListener('input', (event) => {
+				if (!event.isTrusted) {
+					return;
+				}
+				window.clearTimeout(searchTrackTimer);
+				const query = searchbar.value.trim();
+				if (query.length === 0) {
+					return;
+				}
+				const locale = currentLocale();
+				searchTrackTimer = window.setTimeout(() => {
+					trackDocsEvent(
+						TRACK_CATEGORY.click,
+						'docs.search.query',
+						`${locale}:${query.slice(0, 512)}`
+					);
+				}, 500);
+			});
+		}
+
+		document.addEventListener('click', (event) => {
+			if (!(event.target instanceof Element)) {
+				return;
+			}
+
+			const themeButton = event.target.closest(
+				'#mdbook-theme-list .theme'
+			);
+			if (themeButton instanceof HTMLElement) {
+				trackDocsEvent(
+					TRACK_CATEGORY.click,
+					'docs.theme.change',
+					themeButton.id.replace(/^mdbook-theme-/u, '')
+				);
+			}
+
+			if (event.target.closest('.clipboard-button') !== null) {
+				trackDocsEvent(
+					TRACK_CATEGORY.click,
+					'docs.code.copy',
+					currentLocale()
+				);
+			}
+
+			if (event.target.closest('a[data-fancybox]') !== null) {
+				trackDocsEvent(
+					TRACK_CATEGORY.click,
+					'docs.image.open',
+					currentLocale()
+				);
 			}
 		});
 
@@ -658,7 +786,15 @@
 
 			const locale = item.getAttribute('data-doc-locale');
 			if (locale !== null) {
+				const previousLocale = currentLocale();
 				applyLocale(locale, { persist: true });
+				if (locale !== previousLocale) {
+					trackDocsEvent(
+						TRACK_CATEGORY.click,
+						'docs.language.change',
+						`${previousLocale}->${locale}`
+					);
+				}
 			}
 			closeLangList();
 		});
