@@ -20,17 +20,12 @@
 		"cheerio": "^1.2.0",
 		"esbuild": "^0.28.2",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.3",
+		"lint-staged": "^17.7.0",
 		"only-allow": "^1.2.2",
 		"prettier": "^3.10.2",
 		"typescript": "^7.0.2"
 	},
 	"lint-staged": {
 		"*": "prettier --ignore-unknown --write"
-	},
-	"pnpm": {
-		"onlyBuiltDependencies": [
-			"esbuild"
-		]
 	}
 }

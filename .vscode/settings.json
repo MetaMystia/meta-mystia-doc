@@ -13,7 +13,7 @@
 	"explorer.fileNesting.enabled": true,
 	"explorer.fileNesting.expand": false,
 	"explorer.fileNesting.patterns": {
-		"package.json": ".*ignore, .*rc, .editorconfig, .git*, pnpm-lock.yaml, tsconfig.json",
+		"package.json": ".*ignore, .*rc, .editorconfig, .git*, pnpm-lock.yaml, pnpm-workspace.yaml, tsconfig.json",
 		"README.md": "LICENSE"
 	},
 	"cSpell.words": [
