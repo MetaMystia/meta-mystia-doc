@@ -1,4 +1,4 @@
-# Hello World 其一
+# Hello World其一
 
 本節從一個最小示例開始，示範如何建立可由BepInEx載入的Unity IL2CPP Mod，並在Unity生命週期中執行自訂程式碼。
 
@@ -155,7 +155,7 @@ public class Plugin : BasePlugin
 
     public override void Load()
     {
-        Log.LogInfo($"Plugin HelloWorld-v0.0.0 is loaded!"); // Mod 加载时会打印该信息
+        Log.LogInfo($"Plugin HelloWorld-v0.0.0 is loaded!"); // Mod 載入時會輸出這則訊息
 
         try
         {
@@ -241,11 +241,11 @@ public class PluginManager : MonoBehaviour
 
     }
 
-    private void Update() // Unity 每一帧都会调用该方法
+    private void Update() // Unity 每幀都會呼叫此方法
     {
-        if (Input.GetKeyDown(KeyCode.F1)) // 按下 F1 键时
+        if (Input.GetKeyDown(KeyCode.F1)) // 按下 F1 鍵時
         {
-            Log.LogWarning("HelloWorld from my first IL2CPP Mod!"); // 在控制台打印一行日志
+            Log.LogWarning("HelloWorld from my first IL2CPP Mod!"); // 在主控台輸出一行日誌
         }
     }
 }

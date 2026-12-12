@@ -25,7 +25,7 @@ Every player presses <kbd>/</kbd> to open the command box and enters:
 /mp id PlayerName
 ```
 
-`PlayerName` is the name shown to other players; replace it with your own name. Names cannot contain spaces, and cannot duplicate another player's name in the room. If you do not set one, your computer name is used.
+`PlayerName` is the name shown to other players; replace it with your own name. Names cannot contain spaces, and cannot duplicate another player's name in the room. If you do not set one, your computer name is used. If the detected computer name is truncated or otherwise unsuitable, set the full name manually with `/mp id`.
 
 ## Server mode {#server_mode}
 
@@ -124,7 +124,7 @@ The keys below are MetaMystia's defaults. If you changed the mod's configuration
 | <kbd>T</kbd>                | Open the chat input                                                                                                           |
 | <kbd>/</kbd>                | Open the command input                                                                                                        |
 | <kbd>Enter</kbd>            | Input closed: show/hide the player list; input open: insert the highlighted suggestion if present, otherwise send the message |
-| <kbd>Esc</kbd>              | Close the input                                                                                                               |
+| <kbd>Esc</kbd>              | Close the input; if a completion suggestion is selected, dismiss the suggestion list first                                    |
 | <kbd>&#92;</kbd>            | Show/hide the status text in the bottom-left corner                                                                           |
 | <kbd>Tab</kbd>              | Complete the command; press again to cycle through multiple suggestions                                                       |
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Select a suggestion when the list is open; otherwise browse previous commands                                                 |

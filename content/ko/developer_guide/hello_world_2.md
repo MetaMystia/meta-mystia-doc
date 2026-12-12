@@ -47,7 +47,7 @@
 테스트를 위해 `PluginManager.Update`에 다음 코드를 추가합니다:
 
 ```csharp
-if (Input.GetKeyDown(KeyCode.F2)) // 按下 F2 键
+if (Input.GetKeyDown(KeyCode.F2)) // F2 키를 눌렀을 때
 {
 	Common.UI.ReceivedObjectDisplayerController.Instance.NotifyTextMessage("Hello World!");
 }

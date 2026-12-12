@@ -45,9 +45,9 @@
     dotnet build MetaMystia.sln
     ```
 
-9. ビルドは`BepInEx/plugins/MetaMystia-v<バージョン>.dll`を生成し、`MetaMystia.Preloader.dll`を`BepInEx/patchers/MetaMystia`にコピーします。
+9. ビルドでは`BepInEx/plugins/MetaMystia-v<バージョン>.dll`を生成します。
 
-メインプロジェクトのターゲットフレームワークは.NET 6.0で、現在C# 14の構文を使用しているため、開発環境には.NET 10 SDKをインストールします。ソースジェネレータープロジェクトのターゲットフレームワークは.NET Standard 2.0です。`src/MetaMystia.Network.Tests`や`src/MetaMystia.Flow.Tests`などのテストプロジェクトを実行するには、.NET 6ランタイムも必要です。
+メインプロジェクトのターゲットフレームワークは.NET 6.0で、現在C# 14の構文を使用しているため、開発環境には.NET 10 SDKをインストールします。ソースジェネレータープロジェクトのターゲットフレームワークは.NET Standard 2.0です。`tests/MetaMystia.Network.Tests`や`tests/MetaMystia.Flow.Tests`などのテストプロジェクトを実行するには、.NET 6ランタイムも必要です。
 
 ## ツールの準備
 

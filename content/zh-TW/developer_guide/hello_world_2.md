@@ -1,4 +1,4 @@
-# Hello World 其二
+# Hello World其二
 
 本節透過一個具體示例，介紹如何稽核遊戲邏輯並尋找所需的函式入口。示例不能直接套用到所有遊戲，但「根據可見行為提取線索，再用型別、簽名和呼叫關係驗證」的方法具有通用性。這裡的目標是找到《東方夜雀食堂》中顯示左下角通知的函式，並讓它顯示`Hello World!`。
 
@@ -47,7 +47,7 @@
 為進行測試，我們在`PluginManager.Update`中加入如下程式碼：
 
 ```csharp
-if (Input.GetKeyDown(KeyCode.F2)) // 按下 F2 键
+if (Input.GetKeyDown(KeyCode.F2)) // 按下 F2 鍵時
 {
 	Common.UI.ReceivedObjectDisplayerController.Instance.NotifyTextMessage("Hello World!");
 }

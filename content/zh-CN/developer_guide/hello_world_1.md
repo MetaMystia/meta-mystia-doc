@@ -1,4 +1,4 @@
-# Hello World 其一
+# Hello World其一
 
 本节从一个最小示例开始，演示如何创建可由BepInEx加载的Unity IL2CPP Mod，并在Unity生命周期中执行自定义代码。
 

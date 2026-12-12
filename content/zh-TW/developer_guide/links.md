@@ -10,7 +10,7 @@
 
 ## 線上服務
 
-- 文件站：[https://doc.meta-mystia.izakaya.cc/](https://doc.meta-mystia.izakaya.cc/)
+- 文件網站：[https://doc.meta-mystia.izakaya.cc/](https://doc.meta-mystia.izakaya.cc/)
 - ResourceEx線上編輯器：[https://editor.meta-mystia.izakaya.cc/](https://editor.meta-mystia.izakaya.cc/)
 - QQ交流群：[1034953242](https://qm.qq.com/q/s0Qp3QPtOC)
 - 東方夜雀食堂小幫手：[https://izakaya.cc/](https://izakaya.cc/)

@@ -155,7 +155,7 @@ public class Plugin : BasePlugin
 
     public override void Load()
     {
-        Log.LogInfo($"Plugin HelloWorld-v0.0.0 is loaded!"); // Mod 加载时会打印该信息
+        Log.LogInfo($"Plugin HelloWorld-v0.0.0 is loaded!"); // Mod가 로드될 때 출력됩니다
 
         try
         {
@@ -241,11 +241,11 @@ public class PluginManager : MonoBehaviour
 
     }
 
-    private void Update() // Unity 每一帧都会调用该方法
+    private void Update() // Unity가 매 프레임 호출합니다
     {
-        if (Input.GetKeyDown(KeyCode.F1)) // 按下 F1 键时
+        if (Input.GetKeyDown(KeyCode.F1)) // F1 키를 눌렀을 때
         {
-            Log.LogWarning("HelloWorld from my first IL2CPP Mod!"); // 在控制台打印一行日志
+            Log.LogWarning("HelloWorld from my first IL2CPP Mod!"); // 콘솔에 로그 한 줄을 출력합니다
         }
     }
 }

@@ -36,6 +36,7 @@
 		"noopener",
 		"noreferrer",
 		"quan",
+		"reconnections",
 		"resourceex",
 		"scrollbox",
 		"searchbar",
@@ -44,6 +45,7 @@
 		"searchterm",
 		"touhou",
 		"unhide",
-		"winhttp"
+		"winhttp",
+		"Yuyuko"
 	]
 }

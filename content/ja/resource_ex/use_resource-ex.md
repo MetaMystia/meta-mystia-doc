@@ -99,7 +99,7 @@ ResourceExは現在、キャラクター、食材、料理、レシピ、飲み�
 
 ## オンラインエディター
 
-[MetaMystia-ResourceEx-Editor](https://editor.meta-mystia.izakaya.cc)では、`ResourceEx.json`を視覚的に編集してリソースパックをビルドできます。JSONを手書きしたくない创作者に適しています。
+[MetaMystia-ResourceEx-Editor](https://editor.meta-mystia.izakaya.cc)では、`ResourceEx.json`を視覚的に編集してリソースパックをビルドできます。JSONを手書きしたくない制作者に適しています。
 
 - オンラインエディター：[https://editor.meta-mystia.izakaya.cc](https://editor.meta-mystia.izakaya.cc)
 - ソースコード：[https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor](https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor)
@@ -114,8 +114,8 @@ ResourceExは現在、キャラクター、食材、料理、レシピ、飲み�
 
 昼にゲーム本来の連携メニューを開くと、メニューの末尾に次の2項目が表示されます：
 
-- `剧情回放(MetaMystia)`：ゲームのストーリーとResourceExの会話を再生します。ResourceExの会話は一度読んでからでないと再生できません；
-- `资源包礼物邮箱`：リソースパックが設定したギフトを受け取ります。受け取り時に対応する会話が再生されます。ギフトが設定されていない場合はこの項目は使用できません。
+- `剧情回放(MetaMystia)`（ストーリー再生）：ゲームのストーリーとResourceExの会話を再生します。ResourceExの会話は一度読んでからでないと再生できません；
+- `资源包礼物邮箱`（リソースパックのギフトメールボックス）：リソースパックが設定したギフトを受け取ります。受け取り時に対応する会話が再生されます。ギフトが設定されていない場合はこの項目は使用できません。
 
 ## 著作権と再配布
 
@@ -129,7 +129,7 @@ MetaMystiaが提供するリソースパックには、さまざまな出所の�
 - 『東方夜雀食堂』二色幽紫蝶
 - 『東方秋神牧場』二色幽紫蝶
 
-上記作品に関連するキャラクター、名称、世界観などの原著作者の権利は、原作者または権利者に帰属します。
+上記作品に関連するキャラクター、名称、世界観などの著作権は、原作者または権利者に帰属します。
 
 MetaMystiaは原作の内容について著作権を主張しません。
 

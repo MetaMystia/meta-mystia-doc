@@ -114,12 +114,12 @@ Dialogue packages in resource packs can be triggered by quests, events, and the 
 
 When you open the game's original link menu during the day, two entries appear at the end of the menu:
 
-- `剧情回放(MetaMystia)`: replay game stories and ResourceEx dialogue; ResourceEx dialogue must be read once before it can be replayed;
-- `资源包礼物邮箱`: claim gifts configured by resource packs, playing the matching dialogue when claimed. The entry is unavailable when no gifts are configured.
+- `剧情回放(MetaMystia)` (Story Replay): replay game stories and ResourceEx dialogue; ResourceEx dialogue must be read once before it can be replayed;
+- `资源包礼物邮箱` (Resource Pack Gift Mailbox): claim gifts configured by resource packs, playing the matching dialogue when claimed. The entry is unavailable when no gifts are configured.
 
 ## Copyright and redistribution
 
-The resource packs provided by MetaMystia contain content from different sources, and different parts fall under different copyright rules. Please read carefully before using or redistributing.
+The resource packs provided by MetaMystia contain content from different sources, and different parts fall under different copyright rules. Review the applicable terms carefully before using or redistributing the content.
 
 ### 1. Copyright notice for the original works
 
@@ -155,7 +155,7 @@ assets/Character/10001/Portrait/0.png
 assets/Character/10002/Portrait/0.png
 ```
 
-These files are used only within the scope authorized by the original authors' related works.
+These files are used only within the scope permitted by the rights holders of the source works.
 
 They are not MetaMystia original assets and are not covered by the CC license described below. MetaMystia grants no rights to redistribute them or create derivative works from them.
 

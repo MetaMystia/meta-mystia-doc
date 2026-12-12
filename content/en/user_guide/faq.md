@@ -68,7 +68,7 @@ No. Each player keeps using their own save file. Story progress, map unlocks, ch
 
 ### Can players join or reconnect in the middle?
 
-Other players can join while everyone in the room is at the main menu or during the day and the host has not finished the day yet. Once a player enters the pre-opening setup screen or starts the night shift, or the host has finished the day, new joins and reconnections are rejected. Please join at the next time connections are allowed.
+Other players can join while everyone in the room is at the main menu or during the day and the host has not finished the day yet. Once a player enters the pre-opening setup screen or starts the night shift, or the host has finished the day, new joins and reconnections are rejected. Wait until joining is available again.
 
 The game version and MetaMystia version must match, and player names cannot duplicate an online player's name.
 

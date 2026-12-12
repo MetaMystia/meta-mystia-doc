@@ -4,7 +4,7 @@ This page walks you through installing BepInEx and MetaMystia.
 
 ## One-click install {#onclick_install}
 
-The MetaMystia Mod Manager supports one-click install, upgrade, uninstall, enable/disable, and diagnostics. **It is recommended for all players**: leave installation and future updates to it.
+The MetaMystia Mod Manager supports one-click install, upgrade, uninstall, enable/disable, and diagnostics. **It is recommended for all players**; use it for installation and future updates.
 
 1. Download <span class="version-manager">**meta-mystia-manager-v\*.exe**</span> from either address:
     - GitHub:
@@ -22,7 +22,7 @@ The MetaMystia Mod Manager supports one-click install, upgrade, uninstall, enabl
 <details id="install_mod">
 <summary>Show the manual install steps</summary>
 
-Manual installation also works, but you have to get the files yourself, put them into the right folders, and updates are not automatic. For everyday use, prefer the [one-click install](#onclick_install).
+Manual installation is also supported, but you must download the files yourself, place them in the correct folders, and update them manually. For everyday use, prefer the [one-click install](#onclick_install).
 
 ### Before you start
 

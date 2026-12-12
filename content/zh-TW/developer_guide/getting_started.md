@@ -45,9 +45,9 @@
     dotnet build MetaMystia.sln
     ```
 
-9. 建置會產生`BepInEx/plugins/MetaMystia-v<版本>.dll`，並把`MetaMystia.Preloader.dll`複製到`BepInEx/patchers/MetaMystia`。
+9. 建置會產生`BepInEx/plugins/MetaMystia-v<版本>.dll`。
 
-主專案目標框架是.NET 6.0，目前使用C# 14語法，因此開發環境需安裝.NET 10 SDK。原始碼產生器專案目標框架為.NET Standard 2.0。執行`src/MetaMystia.Network.Tests`和`src/MetaMystia.Flow.Tests`等測試專案還需要安裝.NET 6執行階段。
+主專案目標框架是.NET 6.0，目前使用C# 14語法，因此開發環境需安裝.NET 10 SDK。原始碼產生器專案目標框架為.NET Standard 2.0。執行`tests/MetaMystia.Network.Tests`和`tests/MetaMystia.Flow.Tests`等測試專案還需要安裝.NET 6執行階段。
 
 ## 安裝工具
 

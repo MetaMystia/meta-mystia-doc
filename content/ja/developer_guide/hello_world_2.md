@@ -47,7 +47,7 @@
 テストのため、`PluginManager.Update`に次のコードを追加します：
 
 ```csharp
-if (Input.GetKeyDown(KeyCode.F2)) // 按下 F2 键
+if (Input.GetKeyDown(KeyCode.F2)) // F2キーが押されたとき
 {
 	Common.UI.ReceivedObjectDisplayerController.Instance.NotifyTextMessage("Hello World!");
 }

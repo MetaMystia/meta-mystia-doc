@@ -4,7 +4,7 @@ This guide is for contributors who are familiar with C# and .NET but may not hav
 
 ## Building the project
 
-Before you start, make sure your system meets the following requirements and complete the setup in order.
+Before you start, make sure your system meets the following requirements and complete the setup steps in order.
 
 1. **.NET 10 SDK**:
    [https://dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0)
@@ -45,9 +45,9 @@ Before you start, make sure your system meets the following requirements and com
     dotnet build MetaMystia.sln
     ```
 
-9. The build produces `BepInEx/plugins/MetaMystia-v<version>.dll` and copies `MetaMystia.Preloader.dll` into `BepInEx/patchers/MetaMystia`.
+9. The build produces `BepInEx/plugins/MetaMystia-v<version>.dll`.
 
-The main project targets .NET 6.0 and currently uses C# 14 syntax, so install the .NET 10 SDK in your development environment. The source generator project targets .NET Standard 2.0. Running test projects such as `src/MetaMystia.Network.Tests` and `src/MetaMystia.Flow.Tests` also requires the .NET 6 runtime.
+The main project targets .NET 6.0 and currently uses C# 14 syntax, so install the .NET 10 SDK in your development environment. The source generator project targets .NET Standard 2.0. Running test projects such as `tests/MetaMystia.Network.Tests` and `tests/MetaMystia.Flow.Tests` also requires the .NET 6 runtime.
 
 ## Tools
 

@@ -10,7 +10,7 @@ With Mono, Unity compiles C# scripts into IL (intermediate language), which the 
 
 IL2CPP takes a different build path: Unity first converts the IL of the C# scripts into C++ code, and the platform's native compiler (such as MSVC or Clang) then compiles that into machine code. On Windows, the game logic usually lives in `GameAssembly.dll`, and the runtime no longer relies on Mono to execute that script IL.
 
-When reverse engineering, you face native machine code rather than game script IL you can decompile directly. Some information such as class names, method names, and type structure is still kept in the global metadata, and you need to combine the metadata with `GameAssembly.dll` to restore a readable mapping of types and functions.
+When reverse-engineering an IL2CPP build, you are working with native machine code rather than IL that can be decompiled directly. Some information such as class names, method names, and type structure is still kept in the global metadata, and you need to combine the metadata with `GameAssembly.dll` to restore a readable mapping of types and functions.
 
 ## Telling Mono and IL2CPP apart
 
@@ -155,7 +155,7 @@ public class Plugin : BasePlugin
 
     public override void Load()
     {
-        Log.LogInfo($"Plugin HelloWorld-v0.0.0 is loaded!"); // Mod 加载时会打印该信息
+        Log.LogInfo($"Plugin HelloWorld-v0.0.0 is loaded!"); // Printed when the mod is loaded
 
         try
         {
@@ -241,11 +241,11 @@ public class PluginManager : MonoBehaviour
 
     }
 
-    private void Update() // Unity 每一帧都会调用该方法
+    private void Update() // Called by Unity every frame
     {
-        if (Input.GetKeyDown(KeyCode.F1)) // 按下 F1 键时
+        if (Input.GetKeyDown(KeyCode.F1)) // When F1 is pressed
         {
-            Log.LogWarning("HelloWorld from my first IL2CPP Mod!"); // 在控制台打印一行日志
+            Log.LogWarning("HelloWorld from my first IL2CPP Mod!"); // Print one line to the console
         }
     }
 }

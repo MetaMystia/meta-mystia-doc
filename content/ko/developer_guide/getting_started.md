@@ -45,9 +45,9 @@
     dotnet build MetaMystia.sln
     ```
 
-9. 빌드는 `BepInEx/plugins/MetaMystia-v<버전>.dll`을 생성하고 `MetaMystia.Preloader.dll`을 `BepInEx/patchers/MetaMystia`로 복사합니다.
+9. 빌드는 `BepInEx/plugins/MetaMystia-v<버전>.dll`을 생성합니다.
 
-메인 프로젝트의 대상 프레임워크는 .NET 6.0이고 현재 C# 14 문법을 사용하므로 개발 환경에는 .NET 10 SDK를 설치합니다. 소스 생성기 프로젝트의 대상 프레임워크는 .NET Standard 2.0입니다. `src/MetaMystia.Network.Tests`와 `src/MetaMystia.Flow.Tests` 같은 테스트 프로젝트를 실행하려면 .NET 6 런타임도 필요합니다.
+메인 프로젝트의 대상 프레임워크는 .NET 6.0이고 현재 C# 14 문법을 사용하므로 개발 환경에는 .NET 10 SDK를 설치합니다. 소스 생성기 프로젝트의 대상 프레임워크는 .NET Standard 2.0입니다. `tests/MetaMystia.Network.Tests`와 `tests/MetaMystia.Flow.Tests` 같은 테스트 프로젝트를 실행하려면 .NET 6 런타임도 필요합니다.
 
 ## 도구 준비
 
