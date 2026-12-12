@@ -116,6 +116,19 @@ MetaMystia Mod管理工具支援一鍵安裝、升級、解除安裝、啟用/�
 
 </details>
 
+## macOS與CrossOver {#macos_crossover}
+
+在macOS上透過CrossOver執行Windows版遊戲時，Wine預設不會載入BepInEx隨附的`winhttp.dll`。BepInEx透過這個檔案啟動Mod載入器，因此遊戲可能看起來像沒有安裝MetaMystia。
+
+按照正常流程安裝好MetaMystia後：
+
+1. 在CrossOver左側的容器清單中選擇遊戲所在的容器，然後點擊右側的**Wine設定**（`Wine Configuration`）。
+2. 在開啟的視窗中選擇**函式庫**（`Libraries`）分頁。
+3. 在**新增函式庫覆寫**（`New override for library`）輸入框中輸入`winhttp`並選取，然後點擊右側的**新增**（`Add`）。
+4. 在下方已有的函式庫覆寫清單中找到`winhttp`，確認其模式為**原生優先於內建**（`Native then Builtin`）。
+5. 點擊視窗下方的**套用**（`Apply`）。
+6. 完全結束CrossOver並重新啟動。設定正確時，啟動遊戲後應能看到MetaMystia狀態文字，表示Mod已載入。
+
 ## 如何升級 {#update_mod}
 
 ### 一鍵升級

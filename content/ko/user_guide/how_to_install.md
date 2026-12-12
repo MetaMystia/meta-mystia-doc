@@ -116,6 +116,19 @@ MetaMystia Mod 관리 도구는 원클릭 설치, 업그레이드, 제거, 활�
 
 </details>
 
+## macOS와 CrossOver {#macos_crossover}
+
+macOS에서 CrossOver로 Windows 버전 게임을 실행하면 Wine은 기본적으로 BepInEx에 포함된 `winhttp.dll`을 불러오지 않습니다. BepInEx는 이 DLL로 모드 로더를 시작하므로, MetaMystia가 설치되지 않은 것처럼 보일 수 있습니다.
+
+일반 설치 절차로 MetaMystia를 설치한 뒤 다음 설정을 진행하세요:
+
+1. CrossOver 왼쪽의 보틀 목록에서 게임이 설치된 보틀을 선택한 다음 오른쪽의 **Wine Configuration**(Wine 설정)을 클릭합니다.
+2. 열린 창에서 **Libraries**(라이브러리) 탭을 엽니다.
+3. **New override for library**(라이브러리 덮어쓰기 추가) 입력란에 `winhttp`를 입력해 선택한 뒤 오른쪽의 **Add**(추가)를 클릭합니다.
+4. 아래의 기존 덮어쓰기 목록에서 `winhttp`를 찾아 설정값이 **Native then Builtin**(네이티브, 그다음 빌트인)인지 확인합니다.
+5. 창 아래의 **Apply**(적용)를 클릭합니다.
+6. CrossOver를 완전히 종료한 뒤 다시 실행합니다. 설정이 올바르면 게임을 실행했을 때 MetaMystia 상태 문구가 표시되어 모드가 로드된 것을 확인할 수 있습니다.
+
 ## 업그레이드 방법 {#update_mod}
 
 ### 원클릭 업그레이드

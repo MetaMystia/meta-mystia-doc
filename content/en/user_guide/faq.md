@@ -16,6 +16,10 @@ This may happen when you accidentally click the black console window that starts
 
 Press <kbd>Esc</kbd> in the black console window or right-click once to clear the text selection, then check whether the game window recovers.
 
+### The mod does not work when I launch the game through CrossOver on macOS. What should I do?
+
+Wine does not load BepInEx's bundled `winhttp.dll` by default. In CrossOver, select the bottle containing the game, open **Wine Configuration**, add a `winhttp` override in **Libraries**, and make sure its mode is **Native then Builtin**. Click **Apply**, then fully quit and restart CrossOver. See [macOS and CrossOver](./how_to_install.md#macos_crossover) for the detailed steps.
+
 ### The resource pack did not load and reports "missing DLC detected". What can I do?
 
 A resource pack declares the DLCs it depends on; if any of them is missing, the whole pack is not loaded. Run `/resourceex list` to see rejected packs. The example pack needs DLC1, DLC2, DLC4, and DLC5; first make sure you own them on Steam.

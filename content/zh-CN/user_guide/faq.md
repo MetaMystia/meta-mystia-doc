@@ -16,6 +16,10 @@
 
 您可以在黑色控制台窗口内按<kbd>Esc</kbd>或点击一下鼠标右键，取消文本选择，再观察游戏窗口是否恢复正常。
 
+### macOS上用CrossOver启动游戏时Mod无效怎么办？
+
+Wine默认不会加载BepInEx随附的`winhttp.dll`。请在CrossOver中选中游戏所在的容器，打开**Wine配置**，在**函数库**中为`winhttp`添加顶替，并确认模式为**原装先于内建**。点击**应用**后，完全退出并重新启动CrossOver。详细步骤见[macOS与CrossOver](./how_to_install.md#macos_crossover)。
+
 ### 资源包没有加载，提示“检测到缺少DLC”怎么办？
 
 资源包会声明自己依赖的DLC，缺少任何一个，整个包都不会加载。执行`/resourceex list`可以看到被拒绝的包。示例包需要DLC1、DLC2、DLC4和DLC5，请先确认已在Steam上拥有这些DLC。

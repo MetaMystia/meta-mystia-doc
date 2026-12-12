@@ -116,6 +116,19 @@ MetaMystia Mod管理ツールは、ワンクリックでのインストール、
 
 </details>
 
+## macOSとCrossOver {#macos_crossover}
+
+macOSでCrossOverを使ってWindows版のゲームを実行する場合、WineはBepInExに同梱された`winhttp.dll`を既定では読み込みません。BepInExはこのDLLを使ってModローダーを起動するため、MetaMystiaがインストールされていないように見えることがあります。
+
+通常の手順でMetaMystiaをインストールした後、次の設定を行います：
+
+1. CrossOver左側のボトル一覧でゲームが入っているボトルを選び、右側の**Wine Configuration**（Wine設定）をクリックします。
+2. 開いたウィンドウで**Libraries**（ライブラリ）タブを開きます。
+3. **New override for library**（ライブラリの上書きを追加）欄に`winhttp`を入力して選択し、右側の**Add**（追加）をクリックします。
+4. 下の上書き一覧で`winhttp`を探し、モードが**Native then Builtin**（ネイティブ、次にビルトイン）になっていることを確認します。
+5. ウィンドウ下部の**Apply**（適用）をクリックします。
+6. CrossOverを完全に終了してから、もう一度起動します。設定が正しければ、ゲームを起動した際にMetaMystiaのステータス文字が表示され、Modが読み込まれたことを確認できます。
+
 ## アップグレード方法 {#update_mod}
 
 ### ワンクリックアップグレード

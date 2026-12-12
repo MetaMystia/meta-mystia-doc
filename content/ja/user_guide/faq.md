@@ -16,6 +16,10 @@
 
 黒いコンソールウィンドウ内で<kbd>Esc</kbd>を押すか、右クリックしてテキストの選択を解除し、ゲームウィンドウが元に戻るか確認してください。
 
+### macOSでCrossOverからゲームを起動してもModが有効になりません。どうすればいいですか？
+
+WineはBepInExに同梱された`winhttp.dll`を既定では読み込みません。CrossOverでゲームが入っているボトルを選択して**Wine Configuration**を開き、**Libraries**で`winhttp`の上書きを追加して、モードが**Native then Builtin**になっていることを確認してください。**Apply**をクリックした後、CrossOverを完全に終了してから再起動します。詳しい手順は[macOSとCrossOver](./how_to_install.md#macos_crossover)をご覧ください。
+
 ### リソースパックが読み込まれず「DLCの不足を検出」と表示されます。どうすればいいですか？
 
 リソースパックは依存するDLCを宣言しており、1つでも欠けているとパック全体が読み込まれません。`/resourceex list`で拒否されたパックを確認できます。サンプルパックにはDLC1、DLC2、DLC4、DLC5が必要です。まずSteamでこれらを所有しているか確認してください。

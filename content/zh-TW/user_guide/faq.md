@@ -16,6 +16,10 @@
 
 您可以在黑色主控台視窗內按<kbd>Esc</kbd>或點一下滑鼠右鍵，取消文字選取，再觀察遊戲視窗是否恢復正常。
 
+### macOS上用CrossOver啟動遊戲時Mod無效怎麼辦？
+
+Wine預設不會載入BepInEx隨附的`winhttp.dll`。請在CrossOver中選取遊戲所在的容器，開啟**Wine設定**，在**函式庫**中為`winhttp`新增覆寫，並確認模式為**原生優先於內建**。點擊**套用**後，完全結束並重新啟動CrossOver。詳細步驟見[macOS與CrossOver](./how_to_install.md#macos_crossover)。
+
 ### 資源包沒有載入，提示「偵測到缺少DLC」怎麼辦？
 
 資源包會宣告自己依賴的DLC，缺少任何一個，整個包都不會載入。執行`/resourceex list`可以看到被拒絕的包。範例包需要DLC1、DLC2、DLC4和DLC5，請先確認已在Steam上擁有這些DLC。

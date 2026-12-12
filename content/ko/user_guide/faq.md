@@ -16,6 +16,10 @@
 
 검은 콘솔 창에서 <kbd>Esc</kbd>를 누르거나 마우스 오른쪽 버튼을 한 번 클릭해 텍스트 선택을 해제한 뒤, 게임 창이 정상으로 돌아오는지 확인하세요.
 
+### macOS에서 CrossOver로 게임을 실행하면 Mod가 작동하지 않습니다. 어떻게 해야 하나요?
+
+Wine은 기본적으로 BepInEx에 포함된 `winhttp.dll`을 불러오지 않습니다. CrossOver에서 게임이 설치된 보틀을 선택해 **Wine Configuration**을 열고, **Libraries**에서 `winhttp` 덮어쓰기를 추가한 뒤 설정값이 **Native then Builtin**인지 확인하세요. **Apply**를 클릭한 다음 CrossOver를 완전히 종료했다가 다시 실행합니다. 자세한 절차는 [macOS와 CrossOver](./how_to_install.md#macos_crossover)를 참고하세요.
+
 ### 리소스 팩이 로드되지 않고 'DLC 누락 감지'가 표시됩니다. 어떻게 해야 하나요?
 
 리소스 팩은 의존하는 DLC를 선언하며, 하나라도 없으면 팩 전체가 로드되지 않습니다. `/resourceex list`에서 거부된 팩을 확인할 수 있습니다. 예시 팩에는 DLC1, DLC2, DLC4, DLC5가 필요하므로 먼저 Steam에서 보유 여부를 확인하세요.

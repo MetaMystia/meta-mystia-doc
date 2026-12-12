@@ -116,6 +116,19 @@ Just remember this one thing:
 
 </details>
 
+## macOS and CrossOver {#macos_crossover}
+
+When running the Windows version of the game through CrossOver on macOS, Wine does not load the `winhttp.dll` bundled with BepInEx by default. BepInEx uses that DLL to start the mod loader, so the game may behave as if MetaMystia is not installed.
+
+After installing MetaMystia through the normal installation steps:
+
+1. In the CrossOver bottle list on the left, select the bottle containing the game, then click **Wine Configuration** on the right.
+2. Open the **Libraries** tab.
+3. In the **New override for library** field, enter `winhttp`, select it, and click **Add**.
+4. In the existing overrides list below, find `winhttp` and make sure its mode is **Native then Builtin**.
+5. Click **Apply** at the bottom of the window.
+6. Quit CrossOver completely and restart it. If the setup is correct, the MetaMystia status text should appear after launching the game, indicating that the mod has loaded.
+
 ## How to upgrade {#update_mod}
 
 ### One-click upgrade
