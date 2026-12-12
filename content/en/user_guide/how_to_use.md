@@ -119,15 +119,18 @@ After that every player counts as confirmed and the shift starts right away.
 
 The keys below are MetaMystia's defaults. If you changed the mod's configuration, your own settings take precedence.
 
-| Key                         | Action                                                                |
-| --------------------------- | --------------------------------------------------------------------- |
-| <kbd>T</kbd>                | Open the chat input                                                   |
-| <kbd>/</kbd>                | Open the command input                                                |
-| <kbd>Enter</kbd>            | Input closed: show/hide the player list; input open: send the message |
-| <kbd>Esc</kbd>              | Close the input                                                       |
-| <kbd>&#92;</kbd>            | Show/hide the status text in the bottom-left corner                   |
-| <kbd>Tab</kbd>              | Complete the command                                                  |
-| <kbd>↑</kbd> / <kbd>↓</kbd> | Browse previously entered commands                                    |
+| Key                         | Action                                                                                                                        |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| <kbd>T</kbd>                | Open the chat input                                                                                                           |
+| <kbd>/</kbd>                | Open the command input                                                                                                        |
+| <kbd>Enter</kbd>            | Input closed: show/hide the player list; input open: insert the highlighted suggestion if present, otherwise send the message |
+| <kbd>Esc</kbd>              | Close the input                                                                                                               |
+| <kbd>&#92;</kbd>            | Show/hide the status text in the bottom-left corner                                                                           |
+| <kbd>Tab</kbd>              | Complete the command; press again to cycle through multiple suggestions                                                       |
+| <kbd>↑</kbd> / <kbd>↓</kbd> | Select a suggestion when the list is open; otherwise browse previous commands                                                 |
+| <kbd>→</kbd>                | Insert the highlighted completion when the list is open; otherwise move the cursor                                            |
+
+Typing `/` opens command suggestions. Use <kbd>↑</kbd>/<kbd>↓</kbd> to select, <kbd>→</kbd> or <kbd>Enter</kbd> to insert, and <kbd>Tab</kbd> to cycle through suggestions. When no suggestions are shown, <kbd>↑</kbd>/<kbd>↓</kbd> browse command history. Run `/clearhistory` to clear saved command history.
 
 In chat, just type your message; anything starting with `/` is treated as a command. The player list and chat window can be dragged around.
 
@@ -166,7 +169,7 @@ Check in order:
 6. Has anyone in the room entered the pre-opening setup or started the shift, or has the host already finished the day?
 7. Is the firewall, router, or networking tool blocking the connection?
 
-Run `/mp status` to see the current connection state. If it still does not work, see [FAQ](./faq.md).
+Run `/mp status` to see the current connection state. While connected, it also shows every player online on the current server, including players in other rooms. If it still does not work, see [FAQ](./faq.md).
 
 ## Getting help {#get_help}
 
