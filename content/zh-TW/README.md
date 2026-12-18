@@ -53,6 +53,10 @@ ResourceEx是MetaMystia提供的資源擴充功能，可以為遊戲加入：
 
 範例包還包含自訂食材、料理、酒水，以及新角色的對話、羈絆任務、商人和服裝。部分角色劇情仍在製作中，具體內容以目前發布的資源包為準。
 
+## 可選擴充插件
+
+MetaMystia.Extensions提供可單獨安裝的功能插件，例如調整白天加速走路倍率的SprintControl，以及在營業時跳過烹飪音遊（夜雀之歌）的SkipQTE。安裝方式與使用說明請參見[擴充插件](./user_guide/extensions.md)。
+
 ## 目前限制
 
 MetaMystia仍在開發中，目前請注意：

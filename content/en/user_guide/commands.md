@@ -67,6 +67,17 @@ Streaming privacy modes:
 | `/live full`    | Hide player IDs and chat content                                         |
 | `/live off`     | Disable streaming privacy mode                                           |
 
+## Extension plugins
+
+These commands require the corresponding [extension plugins](./extensions.md):
+
+| Command                        | Description                                       |
+| ------------------------------ | ------------------------------------------------- |
+| `/sprint [multiplier]`         | View or set the daytime speed-up multiplier       |
+| `/sprint reset`                | Restore the original speed-up multiplier of `1.5` |
+| `/skipqte`                     | Toggle cooking rhythm game skipping               |
+| `/skipqte on` / `/skipqte off` | Enable or disable cooking rhythm game skipping    |
+
 ## Other
 
 | Command                      | Description                                                     |

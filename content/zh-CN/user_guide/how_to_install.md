@@ -116,6 +116,10 @@ MetaMystia Mod管理工具支持一键安装、升级、卸载、启用/禁用�
 
 </details>
 
+## 安装扩展插件
+
+如果您想调整白天加速走时倍率，或跳过营业时的烹饪音游，可以在安装MetaMystia后按需安装独立的扩展插件。下载和安装方法参见[扩展插件](./extensions.md)。
+
 ## macOS与CrossOver {#macos_crossover}
 
 在macOS上通过CrossOver运行Windows版游戏时，Wine默认不会加载BepInEx随附的`winhttp.dll`。BepInEx通过该文件启动Mod加载器，因此游戏可能看起来像没有安装MetaMystia。

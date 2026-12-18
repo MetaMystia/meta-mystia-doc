@@ -53,6 +53,10 @@ Regular players only need to install resource packs made by others. Creators who
 
 The example pack also includes custom ingredients, dishes, and beverages, plus dialogue, bond quests, merchants, and outfits for the new characters. Some character stories are still in production; the contents of the currently released pack take precedence.
 
+## Optional extension plugins
+
+MetaMystia.Extensions provides independent plugins, including SprintControl, which adjusts the daytime speed-up multiplier, and SkipQTE, which skips the cooking rhythm game during service. See [Extension plugins](./user_guide/extensions.md) for installation and usage.
+
 ## Current limitations
 
 MetaMystia is still under development. For now, note that:

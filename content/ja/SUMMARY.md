@@ -8,6 +8,7 @@
 - [使い方](./user_guide/how_to_use.md)
 - [よくある質問](./user_guide/faq.md)
 - [よく使うコマンド](./user_guide/commands.md)
+- [拡張プラグイン](./user_guide/extensions.md)
 - [スキンシステム](./user_guide/skin.md)
 
 # リソース拡張

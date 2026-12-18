@@ -8,6 +8,7 @@
 - [How to use](./user_guide/how_to_use.md)
 - [FAQ](./user_guide/faq.md)
 - [Commands](./user_guide/commands.md)
+- [Extension plugins](./user_guide/extensions.md)
 - [Skin system](./user_guide/skin.md)
 
 # Resource Expansion

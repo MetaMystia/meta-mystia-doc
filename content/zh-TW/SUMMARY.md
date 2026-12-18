@@ -8,6 +8,7 @@
 - [如何使用](./user_guide/how_to_use.md)
 - [常見問題](./user_guide/faq.md)
 - [常用指令](./user_guide/commands.md)
+- [擴充插件](./user_guide/extensions.md)
 - [外觀系統](./user_guide/skin.md)
 
 # 資源擴充

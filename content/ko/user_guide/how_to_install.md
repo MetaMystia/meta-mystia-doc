@@ -116,6 +116,10 @@ MetaMystia Mod 관리 도구는 원클릭 설치, 업그레이드, 제거, 활�
 
 </details>
 
+## 확장 플러그인 설치
+
+낮에 빠르게 걷는 속도 배율을 조절하거나 영업 중 요리 리듬 게임을 건너뛰고 싶다면 MetaMystia를 설치한 후 필요한 독립 확장 플러그인을 설치할 수 있습니다. 다운로드와 설치 방법은 [확장 플러그인](./extensions.md)을 참고하세요.
+
 ## macOS와 CrossOver {#macos_crossover}
 
 macOS에서 CrossOver로 Windows 버전 게임을 실행하면 Wine은 기본적으로 BepInEx에 포함된 `winhttp.dll`을 불러오지 않습니다. BepInEx는 이 DLL로 모드 로더를 시작하므로, MetaMystia가 설치되지 않은 것처럼 보일 수 있습니다.

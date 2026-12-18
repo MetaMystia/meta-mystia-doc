@@ -3,6 +3,7 @@
 ## 项目仓库
 
 - MetaMystia Mod：[https://github.com/MetaMystia/MetaMystia](https://github.com/MetaMystia/MetaMystia)
+- MetaMystia.Extensions扩展插件：[https://github.com/MetaMystia/MetaMystia.Extensions](https://github.com/MetaMystia/MetaMystia.Extensions)
 - ResourceExample示例资源包：[https://github.com/MetaMystia/MetaMystia-ResourceExample](https://github.com/MetaMystia/MetaMystia-ResourceExample)
 - MetaMystia Mod管理工具：[https://github.com/MetaMystia/meta-mystia-manager](https://github.com/MetaMystia/meta-mystia-manager)
 - ResourceEx在线编辑器：[https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor](https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor)

@@ -8,6 +8,7 @@
 - [사용 방법](./user_guide/how_to_use.md)
 - [자주 묻는 질문](./user_guide/faq.md)
 - [자주 쓰는 명령어](./user_guide/commands.md)
+- [확장 플러그인](./user_guide/extensions.md)
 - [스킨 시스템](./user_guide/skin.md)
 
 # 리소스 확장

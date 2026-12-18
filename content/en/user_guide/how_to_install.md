@@ -116,6 +116,10 @@ Just remember this one thing:
 
 </details>
 
+## Install extension plugins
+
+To adjust the daytime speed-up multiplier or skip the cooking rhythm game during service, you can install the independent extension plugins after installing MetaMystia. See [Extension plugins](./extensions.md) for download and installation instructions.
+
 ## macOS and CrossOver {#macos_crossover}
 
 When running the Windows version of the game through CrossOver on macOS, Wine does not load the `winhttp.dll` bundled with BepInEx by default. BepInEx uses that DLL to start the mod loader, so the game may behave as if MetaMystia is not installed.

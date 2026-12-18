@@ -116,6 +116,10 @@ MetaMystia Mod管理ツールは、ワンクリックでのインストール、
 
 </details>
 
+## 拡張プラグインのインストール
+
+昼の加速移動の倍率を調整したり、営業中の料理音ゲーをスキップしたりしたい場合は、MetaMystiaのインストール後に独立した拡張プラグインを必要に応じて追加できます。ダウンロードとインストールの方法は[拡張プラグイン](./extensions.md)を参照してください。
+
 ## macOSとCrossOver {#macos_crossover}
 
 macOSでCrossOverを使ってWindows版のゲームを実行する場合、WineはBepInExに同梱された`winhttp.dll`を既定では読み込みません。BepInExはこのDLLを使ってModローダーを起動するため、MetaMystiaがインストールされていないように見えることがあります。

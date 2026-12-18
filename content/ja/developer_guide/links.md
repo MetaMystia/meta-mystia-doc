@@ -3,6 +3,7 @@
 ## プロジェクトのリポジトリ
 
 - MetaMystia Mod：[https://github.com/MetaMystia/MetaMystia](https://github.com/MetaMystia/MetaMystia)
+- MetaMystia.Extensions拡張プラグイン：[https://github.com/MetaMystia/MetaMystia.Extensions](https://github.com/MetaMystia/MetaMystia.Extensions)
 - ResourceExample サンプルリソースパック：[https://github.com/MetaMystia/MetaMystia-ResourceExample](https://github.com/MetaMystia/MetaMystia-ResourceExample)
 - MetaMystia Mod管理ツール：[https://github.com/MetaMystia/meta-mystia-manager](https://github.com/MetaMystia/meta-mystia-manager)
 - ResourceExオンラインエディター：[https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor](https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor)

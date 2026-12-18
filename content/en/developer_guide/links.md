@@ -3,6 +3,7 @@
 ## Project repositories
 
 - MetaMystia Mod: [https://github.com/MetaMystia/MetaMystia](https://github.com/MetaMystia/MetaMystia)
+- MetaMystia.Extensions extension plugins: [https://github.com/MetaMystia/MetaMystia.Extensions](https://github.com/MetaMystia/MetaMystia.Extensions)
 - ResourceExample example pack: [https://github.com/MetaMystia/MetaMystia-ResourceExample](https://github.com/MetaMystia/MetaMystia-ResourceExample)
 - MetaMystia Mod manager: [https://github.com/MetaMystia/meta-mystia-manager](https://github.com/MetaMystia/meta-mystia-manager)
 - ResourceEx online editor: [https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor](https://github.com/MetaMystia/MetaMystia-ResourceEx-Editor)
