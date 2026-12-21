@@ -321,51 +321,45 @@
 			}
 		});
 
-		/**
-		 * @description Enable Fancybox for images that are the only child of a paragraph
-		 */
-		document.querySelectorAll('p > img:only-child')?.forEach((img) => {
-			if (
-				!(img instanceof HTMLImageElement) ||
-				img.parentNode === null ||
-				img.closest('a')
-			) {
-				return;
-			}
-
-			const link = document.createElement('a');
-			link.dataset.fancybox = 'images';
-			link.href = img.src;
-
-			img.parentNode.replaceChild(link, img);
-			link.appendChild(img);
-		});
-
-		const bindFancybox = () => {
-			if (Fancybox !== undefined) {
-				Fancybox.bind('[data-fancybox="images"]', { theme: 'auto' });
-				return true;
-			}
-		};
-		(() => {
-			if (bindFancybox()) {
-				return;
-			}
-			let fancyboxInitCount = 0;
-			const fancyboxInterval = setInterval(() => {
-				if (Fancybox === undefined) {
-					fancyboxInitCount += 1;
-					if (fancyboxInitCount >= 50) {
-						clearInterval(fancyboxInterval);
+		if (typeof Fancybox !== 'undefined') {
+			document
+				.querySelectorAll('label.checkbox-label')
+				.forEach((label) => {
+					const img = label.querySelector(
+						':scope > input.checkbox-img + img'
+					);
+					if (
+						img instanceof HTMLImageElement &&
+						!label.closest('a')
+					) {
+						const link = document.createElement('a');
+						const locale = img
+							.closest('[data-doc-lang]')
+							?.getAttribute('data-doc-lang');
+						link.dataset.fancybox = `images-${locale ?? 'default'}`;
+						link.href = img.src;
+						label.replaceWith(link);
+						link.appendChild(img);
 					}
-				} else {
-					Fancybox.bind('[data-fancybox="images"]', {
-						theme: 'auto',
-					});
-					clearInterval(fancyboxInterval);
-				}
-			}, 50);
-		})();
+				});
+			const fancybox = Fancybox;
+			const bindFancybox = () => {
+				const dark = ['ayu', 'coal', 'navy'].some((theme) =>
+					document.documentElement.classList.contains(theme)
+				);
+				fancybox.unbind('[data-fancybox]');
+				fancybox.bind('[data-fancybox]', {
+					theme: dark ? 'dark' : 'light',
+				});
+			};
+			bindFancybox();
+			document
+				.getElementById('mdbook-theme-list')
+				?.addEventListener('click', bindFancybox);
+			window
+				.matchMedia('(prefers-color-scheme: dark)')
+				.addEventListener('change', bindFancybox);
+		}
 
 		/**
 		 * @description Fill in the latest version fetched from the version API

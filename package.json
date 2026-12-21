@@ -7,6 +7,7 @@
 		"i18n:bundle": "node scripts/bundle.mjs",
 		"i18n:check": "node scripts/check.mjs",
 		"format": "prettier --cache --write .",
+		"test:assets": "node --test scripts/page-assets.test.mjs",
 		"typecheck": "tsc",
 		"preinstall": "npx only-allow pnpm",
 		"prepare": "husky",

@@ -16,6 +16,8 @@ import { fileURLToPath } from 'node:url';
 
 import * as cheerio from 'cheerio';
 
+import { optimizePageAssets } from './page-assets.mjs';
+
 // 源码位于 scripts/，打包产物位于 scripts/dist/，以 book.toml 所在目录为仓库根
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = existsSync(path.join(SCRIPT_DIR, '..', 'book.toml'))
@@ -279,6 +281,7 @@ async function mergePage(page, localeData) {
 		);
 	}
 	$('#mdbook-content main').html(contentBlocks.join('\n'));
+	optimizePageAssets($);
 
 	$('h1.menu-title').html(
 		activeLocales
