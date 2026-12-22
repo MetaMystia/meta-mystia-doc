@@ -16,6 +16,16 @@ The categories are `ingredient`, `beverage`, and `food`. When using an ID, speci
 
 The console shows the count before and after each change, and additions also show the game’s acquisition notification. Counts are capped at the storage limit, and unlimited stock cannot be changed. In multiplayer, the command changes the current player’s storage.
 
+### SkipIntro
+
+SkipIntro automatically skips startup images and videos that can be skipped with a key press. It is enabled by default. The game still handles platform verification and cloud save synchronization.
+
+- `/skipintro`: Toggle the plugin.
+- `/skipintro off`: Disable the plugin.
+- `/skipintro on`: Enable the plugin.
+
+Settings are saved automatically and take effect the next time the game starts.
+
 ### SkipQTE
 
 SkipQTE skips your cooking rhythm game (Song of the Night Sparrow) during service and treats it as successful. While disconnected from multiplayer, it also continuously provides the instant eating, patience freeze, and throw delivery buffs.

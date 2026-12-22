@@ -76,6 +76,8 @@
 | `/give add [類別] <名稱或ID> [數量]` | 增加食材、酒水或料理的數量   |
 | `/give list <類別>`                  | 查看物品名稱和ID             |
 | `/give set [類別] <名稱或ID> <數量>` | 設定食材、酒水或料理的數量   |
+| `/skipintro`                         | 切換跳過啟動畫面的功能       |
+| `/skipintro on` / `/skipintro off`   | 啟用或關閉跳過啟動畫面的功能 |
 | `/skipqte`                           | 切換跳過烹飪音遊的功能       |
 | `/skipqte on` / `/skipqte off`       | 啟用或關閉跳過烹飪音遊的功能 |
 | `/sprint [倍率]`                     | 查看或設定白天加速走路的倍率 |

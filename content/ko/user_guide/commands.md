@@ -76,6 +76,8 @@
 | `/give add [분류] <이름 또는 ID> [수량]` | 식재료, 술 또는 요리 수량 추가            |
 | `/give list <분류>`                      | 아이템 이름과 ID 목록 보기                |
 | `/give set [분류] <이름 또는 ID> <수량>` | 식재료, 술 또는 요리 수량 설정            |
+| `/skipintro`                             | 시작 화면 건너뛰기 전환                   |
+| `/skipintro on` / `/skipintro off`       | 시작 화면 건너뛰기 켜기 또는 끄기         |
 | `/skipqte`                               | 요리 리듬 게임 건너뛰기 전환              |
 | `/skipqte on` / `/skipqte off`           | 요리 리듬 게임 건너뛰기 켜기 또는 끄기    |
 | `/sprint [multiplier]`                   | 낮에 빠르게 걷는 속도 배율 확인 또는 설정 |

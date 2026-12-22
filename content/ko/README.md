@@ -55,7 +55,7 @@ ResourceEx는 MetaMystia가 제공하는 리소스 확장 기능으로, 게임�
 
 ## 선택형 확장 플러그인
 
-MetaMystia.Extensions는 창고 재고를 변경하는 Give, 영업 중 요리 리듬 게임(야작의 노래)을 건너뛰는 SkipQTE, 낮에 빠르게 걸을 때의 속도 배율을 조절하는 SprintControl 등 개별적으로 설치할 수 있는 플러그인을 제공합니다. 설치와 사용 방법은 [확장 플러그인](./user_guide/extensions.md)을 참고하세요.
+MetaMystia.Extensions는 창고 재고를 변경하는 Give, 시작 화면을 건너뛰는 SkipIntro, 영업 중 요리 리듬 게임(야작의 노래)을 건너뛰는 SkipQTE, 낮에 빠르게 걸을 때의 속도 배율을 조절하는 SprintControl 등 개별적으로 설치할 수 있는 플러그인을 제공합니다. 설치와 사용 방법은 [확장 플러그인](./user_guide/extensions.md)을 참고하세요.
 
 ## 현재 제한 사항
 

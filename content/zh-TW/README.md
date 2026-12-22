@@ -55,7 +55,7 @@ ResourceEx是MetaMystia提供的資源擴充功能，可以為遊戲加入：
 
 ## 可選擴充插件
 
-MetaMystia.Extensions提供可單獨安裝的功能插件，例如修改庫存的Give、在營業時跳過烹飪音遊（夜雀之歌）的SkipQTE，以及調整白天加速走路倍率的SprintControl。安裝方式與使用說明請參見[擴充插件](./user_guide/extensions.md)。
+MetaMystia.Extensions提供可單獨安裝的功能插件，例如修改庫存的Give、跳過啟動畫面的SkipIntro、在營業時跳過烹飪音遊（夜雀之歌）的SkipQTE，以及調整白天加速走路倍率的SprintControl。安裝方式與使用說明請參見[擴充插件](./user_guide/extensions.md)。
 
 ## 目前限制
 

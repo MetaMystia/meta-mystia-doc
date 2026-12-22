@@ -55,7 +55,7 @@ The example pack also includes custom ingredients, dishes, and beverages, plus d
 
 ## Optional extension plugins
 
-MetaMystia.Extensions provides independent plugins, including Give, which modifies inventory quantities; SkipQTE, which skips the cooking rhythm game during service; and SprintControl, which adjusts the daytime speed-up multiplier. See [Extension plugins](./user_guide/extensions.md) for installation and usage.
+MetaMystia.Extensions provides independent plugins, including Give, which modifies inventory quantities; SkipIntro, which skips startup screens; SkipQTE, which skips the cooking rhythm game during service; and SprintControl, which adjusts the daytime speed-up multiplier. See [Extension plugins](./user_guide/extensions.md) for installation and usage.
 
 ## Current limitations
 
