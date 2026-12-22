@@ -6,13 +6,13 @@
 
 ### SkipQTE
 
-SkipQTE skips the cooking rhythm game (Song of the Night Sparrow) during service and continuously provides the instant eating, patience freeze, and throw delivery buffs.
+SkipQTE skips your cooking rhythm game (Song of the Night Sparrow) during service and treats it as successful. While disconnected from multiplayer, it also continuously provides the instant eating, patience freeze, and throw delivery buffs.
 
 - `/skipqte`: Toggle the plugin.
 - `/skipqte on`: Enable the plugin.
 - `/skipqte off`: Disable the plugin.
 
-SkipQTE is automatically disabled during multiplayer. After disconnecting, its features resume if the plugin is enabled.
+While connecting to or connected to multiplayer, your cooking rhythm game is still skipped; the game and MetaMystia handle rewards and cooking synchronization as usual. The continuous buffs provided by the plugin are suspended and resume after disconnecting if the plugin is enabled.
 
 ### SprintControl
 
