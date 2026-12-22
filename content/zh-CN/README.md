@@ -55,7 +55,7 @@ ResourceEx是MetaMystia提供的资源扩展功能，可以为游戏添加：
 
 ## 可选扩展插件
 
-MetaMystia.Extensions提供可单独安装的功能插件，例如调整白天加速走时倍率的SprintControl，以及在营业时跳过烹饪音游（夜雀之歌）的SkipQTE。安装方法和使用说明参见[扩展插件](./user_guide/extensions.md)。
+MetaMystia.Extensions提供可单独安装的功能插件，例如修改库存的Give、在营业时跳过烹饪音游（夜雀之歌）的SkipQTE，以及调整白天加速走时倍率的SprintControl。安装方法和使用说明参见[扩展插件](./user_guide/extensions.md)。
 
 ## 当前限制
 

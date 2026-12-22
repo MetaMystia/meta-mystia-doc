@@ -4,6 +4,18 @@
 
 ## Available plugins
 
+### Give
+
+Give adjusts the quantities of ingredients, beverages, and food in the current save.
+
+- `/give add [category] <name or ID> [count]`: Add items; the default count is `1`.
+- `/give list <category>`: Browse item names and IDs.
+- `/give set [category] <name or ID> <count>`: Set the count; `0` clears the item.
+
+The categories are `ingredient`, `beverage`, and `food`. When using an ID, specify its category. If an item name contains spaces, enclose the name in double quotes. If the name contains double quotes, use the category and ID instead. Use a category and ID to distinguish items with the same name. Completion displays names and inserts IDs. In the list, press left or right with an empty input field to change pages; typing or closing the console exits the list.
+
+The console shows the count before and after each change, and additions also show the game’s acquisition notification. Counts are capped at the storage limit, and unlimited stock cannot be changed. In multiplayer, the command changes the current player’s storage.
+
 ### SkipQTE
 
 SkipQTE skips your cooking rhythm game (Song of the Night Sparrow) during service and treats it as successful. While disconnected from multiplayer, it also continuously provides the instant eating, patience freeze, and throw delivery buffs.
@@ -30,7 +42,7 @@ SprintControl adjusts the speed-up multiplier for daytime movement. The default 
     - GitHub: [https://github.com/MetaMystia/MetaMystia.Extensions](https://github.com/MetaMystia/MetaMystia.Extensions)
     - Project server: [https://url.izakaya.cc/getMetaMystiaExtensions](https://url.izakaya.cc/getMetaMystiaExtensions)
 
-3. Put the downloaded plugin DLL in `BepInEx/plugins` inside the game root directory. SkipQTE and SprintControl have separate DLLs; install only the plugins you want to use.
+3. Put the downloaded plugin DLL in `BepInEx/plugins` inside the game root directory. Each plugin has its own DLL; install only the plugins you want to use.
 4. Start the game and enter the corresponding command in the MetaMystia console.
 
 When upgrading a plugin, delete its old DLL to avoid loading multiple versions. For more information about versions and usage, see the [MetaMystia.Extensions repository](https://github.com/MetaMystia/MetaMystia.Extensions).

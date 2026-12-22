@@ -71,12 +71,15 @@ Streaming privacy modes:
 
 These commands require the corresponding [extension plugins](./extensions.md):
 
-| Command                        | Description                                       |
-| ------------------------------ | ------------------------------------------------- |
-| `/sprint [multiplier]`         | View or set the daytime speed-up multiplier       |
-| `/sprint reset`                | Restore the original speed-up multiplier of `1.5` |
-| `/skipqte`                     | Toggle cooking rhythm game skipping               |
-| `/skipqte on` / `/skipqte off` | Enable or disable cooking rhythm game skipping    |
+| Command                                     | Description                                         |
+| ------------------------------------------- | --------------------------------------------------- |
+| `/give add [category] <name or ID> [count]` | Add ingredients, beverages, or food                 |
+| `/give list <category>`                     | Browse item names and IDs                           |
+| `/give set [category] <name or ID> <count>` | Set the quantity of ingredients, beverages, or food |
+| `/skipqte`                                  | Toggle cooking rhythm game skipping                 |
+| `/skipqte on` / `/skipqte off`              | Enable or disable cooking rhythm game skipping      |
+| `/sprint [multiplier]`                      | View or set the daytime speed-up multiplier         |
+| `/sprint reset`                             | Restore the original speed-up multiplier of `1.5`   |
 
 ## Other
 

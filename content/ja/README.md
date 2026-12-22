@@ -55,7 +55,7 @@ ResourceExはMetaMystiaが提供するリソース拡張機能で、ゲームに
 
 ## 任意の拡張プラグイン
 
-MetaMystia.Extensionsでは、昼の加速移動の倍率を調整するSprintControlや、営業中の料理音ゲー（夜雀の歌）をスキップするSkipQTEなど、個別にインストールできるプラグインを提供しています。インストール方法と使い方は[拡張プラグイン](./user_guide/extensions.md)を参照してください。
+MetaMystia.Extensionsでは、倉庫の在庫を変更するGive、営業中の料理音ゲー（夜雀の歌）をスキップするSkipQTE、昼の加速移動の倍率を調整するSprintControlなど、個別にインストールできるプラグインを提供しています。インストール方法と使い方は[拡張プラグイン](./user_guide/extensions.md)を参照してください。
 
 ## 現在の制限
 
